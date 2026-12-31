@@ -583,3 +583,21 @@
         inset: 20% 19% 13%;
     }
 }
+#gallery .gallery-track {
+    grid-template-columns: 1fr 1.3fr 1fr;
+    width: min(80%, 1050px);
+    gap: clamp(10px, 1.5vw, 24px);
+}
+
+#gallery .couple-photo img {
+    object-fit: contain;
+    object-position: center;
+    background: #f9e8bb;
+}
+
+@media (max-width: 700px) {
+    #gallery .gallery-track {
+        width: 82%;
+        gap: 7px;
+    }
+}
