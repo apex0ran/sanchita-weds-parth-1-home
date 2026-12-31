@@ -497,7 +497,7 @@
 
 /* Opening invitation: the senders sit between the venue and the open button. */
 .hero-senders {
-    color: #741d23;
+    color: #6c0000;
     text-align: center;
     margin-top: 5px;
     animation: hero-enter .8s both 1.26s;
