@@ -601,3 +601,17 @@
         gap: 7px;
     }
 }
+#gallery .gallery-track {
+    grid-template-columns: 1fr;
+    width: auto;
+    height: 58%;
+    aspect-ratio: 3 / 4;
+    max-width: 82%;
+    bottom: auto;
+    gap: 0;
+}
+
+#gallery .couple-photo img {
+    object-fit: contain;
+    object-position: center;
+}
